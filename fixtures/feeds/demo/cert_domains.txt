@@ -1,0 +1,6 @@
+# Synthetic CERT Polska demo snapshot.  Reserved .test domains only.
+# This file is not a real CERT Polska download and must never be presented as
+# one.  A listed domain covers itself and child labels, not its parent.
+both.test
+example.test
+legacy-payment.test

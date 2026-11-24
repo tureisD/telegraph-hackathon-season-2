@@ -1,0 +1,20 @@
+{
+  "fixture_id": "enum-safe",
+  "evidence_mode": "synthetic",
+  "requires": "model_injection",
+  "manifest": "miners/url-reputation/miner.yaml",
+  "intent": "URL_SAFE_GENERAL",
+  "endpoint": "/v1/url-reputation",
+  "method": "POST",
+  "request": {
+    "url": "https://merchant.test/pay"
+  },
+  "expected_http_status": 200,
+  "response": {
+    "url": "https://merchant.test/pay",
+    "verdict": "Safe",
+    "detections": 0,
+    "summary": "No fresh match and a validated favorable decision was injected for this synthetic adapter test."
+  },
+  "note": "Synthetic enum response for offline mapping verification. Reserved .test URL; not a live capture and not a real phishing URL. Safe requires a released model decision injected in-process; the feed-only baseline cannot emit it, so the default verifier profile reports this fixture not_exercised (model_not_injected)."
+}

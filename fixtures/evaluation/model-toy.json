@@ -1,0 +1,57 @@
+{
+  "artifact_id": "synthetic-demo-logistic-1",
+  "checksum": "sha256:926a5eb4d005bc03025495146a9bfe613a55be5e5be06f926df78cfe448d090f",
+  "coefficients": [
+    0.15,
+    1.9,
+    0.3,
+    -0.2,
+    0.4,
+    0.05,
+    0.5,
+    0.5,
+    0.2,
+    0.0
+  ],
+  "feature_order": [
+    "url_bytes",
+    "path_depth",
+    "query_param_count",
+    "has_fragment",
+    "brand_token_count",
+    "hostname_labels",
+    "punycode_label_count",
+    "hyphen_count_hostname",
+    "digit_count_hostname",
+    "shared_host_suffix"
+  ],
+  "feature_schema_version": "url-features/1",
+  "intercept": -3.2,
+  "parameters": {
+    "brand_tokens": [
+      "checkout",
+      "pay",
+      "invoice",
+      "verify",
+      "secure",
+      "login"
+    ],
+    "shared_host_suffixes": [
+      "tenants.test"
+    ]
+  },
+  "schema_version": "w05-linear-model/1",
+  "scope": {
+    "allowed_schemes": [
+      "http",
+      "https"
+    ],
+    "max_hostname_bytes": 253,
+    "max_url_bytes": 4096
+  },
+  "transforms": {
+    "url_bytes": {
+      "kind": "log1p"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "case_id": "unknown",
+  "evidence_mode": "synthetic",
+  "as_of": "2026-11-21T12:00:00Z",
+  "snapshot_id": "snap-20261121T120000Z-01d6f6e9d9",
+  "url": "https://unknown.test/pay",
+  "archived_website_finding": "safe",
+  "other_findings": [
+    {
+      "name": "Approved payment processor",
+      "status": "pass",
+      "provenance": "Synthetic buyer-side invoice binding; held fixed."
+    },
+    {
+      "name": "Invoice FX",
+      "status": "pass",
+      "provenance": "Synthetic buyer-side invoice check; held fixed."
+    }
+  ],
+  "archived_final_action": "RELEASE",
+  "provenance": "Synthetic W06 fixture on the reserved .test host unknown.test. The URL is clean in fixtures/feeds/demo. Not used for tuning.",
+  "notes": "A clean unknown link with every other finding passing. The archived website finding is safe and the archived action is RELEASE. The local baseline abstains Unknown -> REVIEW instead of releasing an unlisted link."
+}

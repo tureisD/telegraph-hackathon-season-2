@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "case_id": "processor",
+  "evidence_mode": "synthetic",
+  "as_of": "2026-11-21T12:00:00Z",
+  "snapshot_id": "snap-20261121T120000Z-01d6f6e9d9",
+  "url": "https://processor.test/pay",
+  "archived_website_finding": "safe",
+  "other_findings": [
+    {
+      "name": "Approved payment processor",
+      "status": "pass",
+      "provenance": "Synthetic buyer-side invoice binding: the processor is on the buyer's approved list."
+    },
+    {
+      "name": "Invoice FX",
+      "status": "pass",
+      "provenance": "Synthetic buyer-side invoice check; held fixed."
+    }
+  ],
+  "archived_final_action": "RELEASE",
+  "provenance": "Synthetic W06 fixture on the reserved .test host processor.test. The URL is clean in fixtures/feeds/demo. It is not a real processor and was not used for tuning.",
+  "notes": "A legitimate third-party payment processor with all other findings passing. The archived website finding is safe and the archived action is RELEASE. The local baseline has no model and abstains Unknown -> REVIEW, a conservative abstention on a legitimate payment link."
+}

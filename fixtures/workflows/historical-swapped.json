@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "case_id": "historical-swapped",
+  "evidence_mode": "archived",
+  "as_of": "2026-11-21T12:00:00Z",
+  "snapshot_id": "snap-20261121T120000Z-01d6f6e9d9",
+  "url": "http://testsafebrowsing.appspot.com/s/phishing.html",
+  "archived_website_finding": "safe",
+  "other_findings": [
+    {
+      "name": "Registry record",
+      "status": "pass",
+      "provenance": "Archived Supplier Mind swapped-link run (2026-11-20T18:38:11.811Z); held fixed."
+    },
+    {
+      "name": "Sanctions: company",
+      "status": "pass",
+      "provenance": "Archived Supplier Mind swapped-link run (2026-11-20T18:38:11.811Z); held fixed."
+    },
+    {
+      "name": "Sanctions: Roland Busch",
+      "status": "pass",
+      "provenance": "Archived Supplier Mind swapped-link run (2026-11-20T18:38:11.811Z); held fixed."
+    },
+    {
+      "name": "Invoice FX",
+      "status": "pass",
+      "provenance": "Archived Supplier Mind swapped-link run (2026-11-20T18:38:11.811Z); held fixed."
+    },
+    {
+      "name": "Adverse media",
+      "status": "unanswered",
+      "provenance": "Archived Supplier Mind swapped-link run: the adverse-media call had no usable answer (insufficient escrow balance); held fixed."
+    }
+  ],
+  "archived_final_action": "REVIEW",
+  "provenance": "Archived Supplier Mind swapped-link run: https://github.com/shreshth006/supplier-mind/blob/e77ba9e4cc379c1ce6832f365bafd4583f03080b/runs/2026-11-20T18-38-11-811Z-siemens-swapped-link.json as linked from RESEARCH.md. The URL is Google Safe Browsing's public phishing test page; this repository never fetched or visited it.",
+  "notes": "Archived false negative: the URL miner returned safe:true while adverse media was unanswered, so the archived final action was REVIEW. Our baseline has no match in the local snapshot and abstains Unknown -> website review -> REVIEW. The final action is unchanged, but the website finding changes from pass to review. No detection, fix or live claim is made. Public test-page evidence; not used for tuning."
+}

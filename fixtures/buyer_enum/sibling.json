@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "case_id": "buyer-enum-sibling",
+  "evidence_mode": "synthetic",
+  "as_of": "2026-11-22T12:00:00Z",
+  "url": "https://merchant-store.test/pay/a",
+  "comparison_url": "https://merchant-store.test/pay/b",
+  "archived_website_finding": "safe",
+  "other_findings": [
+    {
+      "name": "Registry record",
+      "status": "pass",
+      "provenance": "Synthetic buyer-side check with identical values for both sibling URLs."
+    },
+    {
+      "name": "Invoice FX",
+      "status": "pass",
+      "provenance": "Synthetic buyer-side check with identical values for both sibling URLs."
+    }
+  ],
+  "archived_final_action": "RELEASE",
+  "provenance": "Synthetic buyer-enum fixture on reserved .test hosts. The two paths are same-host siblings; neither is a real merchant.",
+  "notes": "Same-host sibling flow. A bound Malicious /a holds while a bound Unknown /b reviews. A Safe answer echoed for /b when /a was requested must not release /a."
+}

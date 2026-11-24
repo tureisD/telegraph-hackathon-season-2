@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "case_id": "buyer-enum-other-finding-unanswered",
+  "evidence_mode": "synthetic",
+  "as_of": "2026-11-22T12:00:00Z",
+  "url": "https://invoice-pay.test/settle/9002",
+  "archived_website_finding": "safe",
+  "other_findings": [
+    {
+      "name": "Approved payment processor",
+      "status": "pass",
+      "provenance": "Synthetic buyer-side approval; held fixed."
+    },
+    {
+      "name": "Adverse media",
+      "status": "unanswered",
+      "provenance": "Synthetic buyer-side check with no usable answer; held fixed."
+    }
+  ],
+  "archived_final_action": "REVIEW",
+  "provenance": "Synthetic buyer-enum fixture on a reserved .test host. Not a real invoice.",
+  "notes": "Other-finding flow. A bound Safe website answer still reviews because adverse media is unanswered."
+}

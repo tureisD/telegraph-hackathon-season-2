@@ -1,0 +1,27 @@
+{
+  "description": "Synthetic tenant-grouping cases for reserved .test domains. RFC 6761 reserves .test, so the pinned Public Suffix List has no entry for it. The cases inject 'tenants.test' as an explicit private suffix, mirroring a PSL private-section entry. No host is resolved or contacted.",
+  "psl": {
+    "provider": "tldextract",
+    "version": "5.4.0",
+    "snapshot_version": "2025-04-07_15-51-09_UTC",
+    "include_private_domains": true,
+    "network_access": false
+  },
+  "explicit_private_suffixes": [
+    "tenants.test"
+  ],
+  "cases": [
+    {
+      "url": "https://tenant-a.tenants.test/pay",
+      "tenant_group": "tenant-a.tenants.test"
+    },
+    {
+      "url": "https://tenant-b.tenants.test/pay",
+      "tenant_group": "tenant-b.tenants.test"
+    },
+    {
+      "url": "https://www.tenant-a.tenants.test/pay",
+      "tenant_group": "tenant-a.tenants.test"
+    }
+  ]
+}

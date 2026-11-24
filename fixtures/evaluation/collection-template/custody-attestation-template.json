@@ -1,0 +1,9 @@
+{
+  "schema_version": "label-custody/1",
+  "reviewer_custody": true,
+  "reviewer": "reviewer-placeholder",
+  "attested_at": "2026-11-22T18:00:00Z",
+  "labels_sha256": "<replace with the lowercase sha256 of the labels file>",
+  "freeze_sha256": "<replace with the lowercase sha256 of the sealed freeze artifact>",
+  "statement": "I retain the case-to-label mapping outside the repository and attest that the labels were established independently of the Provider and feed, and that the sealed freeze digest above is the one I reviewed."
+}

@@ -1,0 +1,56 @@
+# OFFLINE CANDIDATE - not registered and not deployable.
+# The loopback base_url below cannot be reached by a Telegraph node.
+# The candidate id and slug were checked against GET /api/miners on
+# 2026-11-21; see README.md. Recheck uniqueness before any registration.
+version: "1"
+kind: miner
+id: 7310061
+slug: telegraph-url-reputation-provider
+protocol: generic
+name: Telegraph URL Reputation (offline candidate)
+description: >-
+  URL reputation Provider candidate for invoice-review agents. It assesses an
+  absolute HTTP(S) URL against locally pinned abuse-feed evidence and returns
+  an enum verdict with a distinct fresh-source detection count. It never
+  visits the submitted URL.
+base_url: http://127.0.0.1:8000
+
+endpoints:
+  - path: /v1/url-reputation
+    external_path: /v1/url-reputation
+    method: POST
+    description: >-
+      Assess an absolute HTTP(S) URL for confirmed abuse-feed matches and
+      return Safe, Suspicious, Malicious or Unknown with a distinct
+      fresh-source detection count. The Provider never visits the submitted
+      URL. The local service accepts at most 4096 UTF-8 bytes for url; the
+      on-chain URL_SAFE_GENERAL request contract caps url at 256 bytes.
+    intents: [URL_SAFE_GENERAL]
+    params:
+      body:
+        required:
+          - name: url
+            type: string
+            intents: ["*"]
+            description: >-
+              Absolute http:// or https:// URL to assess. The local service
+              accepts at most 4096 UTF-8 bytes; the on-chain URL_SAFE_GENERAL
+              request cap is 256 bytes. Credentials, bare hosts, control
+              characters and non-HTTP(S) schemes are rejected.
+
+semantics:
+  signal_mapping:
+    label_field: verdict
+  supported_intents:
+    - URL_SAFE_GENERAL
+
+intent_mapping:
+  URL_SAFE_GENERAL:
+    endpoint: /v1/url-reputation
+    input:
+      url: {from: url}
+    output:
+      url: {path: url}
+      verdict: {path: verdict}
+      detections: {path: detections}
+      summary: {path: summary}

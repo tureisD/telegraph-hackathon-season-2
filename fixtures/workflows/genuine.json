@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "case_id": "genuine",
+  "evidence_mode": "archived",
+  "as_of": "2026-11-21T12:00:00Z",
+  "snapshot_id": "snap-20261121T120000Z-01d6f6e9d9",
+  "url": "https://www.siemens.com",
+  "archived_website_finding": "safe",
+  "other_findings": [
+    {
+      "name": "Registry record",
+      "status": "pass",
+      "provenance": "Archived Supplier Mind genuine run (2026-11-20T18:30:35.860Z); held fixed."
+    },
+    {
+      "name": "Sanctions: company",
+      "status": "pass",
+      "provenance": "Archived Supplier Mind genuine run (2026-11-20T18:30:35.860Z); held fixed."
+    },
+    {
+      "name": "Sanctions: Roland Busch",
+      "status": "pass",
+      "provenance": "Archived Supplier Mind genuine run (2026-11-20T18:30:35.860Z); held fixed."
+    },
+    {
+      "name": "Invoice FX",
+      "status": "pass",
+      "provenance": "Archived Supplier Mind genuine run (2026-11-20T18:30:35.860Z); held fixed."
+    },
+    {
+      "name": "Adverse media",
+      "status": "pass",
+      "provenance": "Archived Supplier Mind genuine run (2026-11-20T18:30:35.860Z); held fixed."
+    }
+  ],
+  "archived_final_action": "RELEASE",
+  "provenance": "Archived Supplier Mind genuine run: https://github.com/shreshth006/supplier-mind/blob/e77ba9e4cc379c1ce6832f365bafd4583f03080b/runs/2026-11-20T18-30-35-860Z-siemens.json as linked from RESEARCH.md. The public supplier homepage is recorded in that run; this repository never fetched the page.",
+  "notes": "Archived public Siemens homepage case. The URL miner returned safe:true and the archived final action was RELEASE. The local baseline has no model and abstains Unknown on the miss, so the website finding becomes review and the final action REVIEW. This case is archived evidence and is not used for tuning."
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "fixture_clock": "2026-11-21T12:00:00Z",
+  "sources": [
+    {
+      "source_id": "cert",
+      "scope": "domain",
+      "required": true,
+      "cadence_seconds": 300,
+      "stale_after_seconds": 1800,
+      "checked_at": "2026-11-21T12:00:00Z",
+      "result": "downloaded",
+      "content_file": "cert_domains.txt",
+      "content_type": "text/plain",
+      "etag": "\"demo-cert-1\"",
+      "last_modified": "Sat, 21 Nov 2026 11:59:00 GMT",
+      "min_entries": 1,
+      "max_drop_fraction": null
+    },
+    {
+      "source_id": "phishtank",
+      "scope": "exact_url",
+      "required": true,
+      "cadence_seconds": 3600,
+      "stale_after_seconds": 10800,
+      "checked_at": "2026-11-21T12:00:00Z",
+      "result": "downloaded",
+      "content_file": "phishtank_online.json",
+      "content_type": "application/json",
+      "etag": "\"demo-phishtank-1\"",
+      "last_modified": "Sat, 21 Nov 2026 11:59:00 GMT",
+      "min_entries": 1,
+      "max_drop_fraction": null
+    }
+  ]
+}

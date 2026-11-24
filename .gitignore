@@ -1,0 +1,31 @@
+# Local virtual environment and Python artefacts
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Operational state, generated snapshots and captures
+.local/
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+snapshots/
+
+# Keys, receipts and protected evaluation material
+.env
+.env.*
+*.key
+*.pem
+*.seed
+secrets/
+private/
+restricted/

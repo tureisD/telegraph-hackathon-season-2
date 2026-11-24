@@ -1,0 +1,17 @@
+{
+  "fixture_id": "boolean-safe-true",
+  "evidence_mode": "synthetic",
+  "requires": "model_injection",
+  "manifest": "miners/url-reputation/miner.boolean-candidate.yaml",
+  "intent": "URL_SCAN_VERDICT",
+  "endpoint": "/v1/url-verdict",
+  "method": "POST",
+  "request": {
+    "url": "https://merchant.test/pay"
+  },
+  "expected_http_status": 200,
+  "response": {
+    "safe": true
+  },
+  "note": "Synthetic Boolean response for offline mapping verification. Reserved .test URL; not a live capture and not a real phishing URL. This conclusive true branch requires an injected released model decision; the feed-only baseline cannot emit it, so the default verifier profile reports this fixture not_exercised (model_not_injected)."
+}

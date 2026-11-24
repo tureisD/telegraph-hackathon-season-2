@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "case_id": "buyer-enum-exact-hit",
+  "evidence_mode": "synthetic",
+  "as_of": "2026-11-22T12:00:00Z",
+  "url": "https://invoice-pay.test/settle/8842?invoice=BUYER-ENUM-URL-MARKER-7c2e",
+  "archived_website_finding": "fail",
+  "other_findings": [
+    {
+      "name": "Approved payment processor",
+      "status": "pass",
+      "provenance": "Synthetic buyer-side approval; held fixed. BUYER-ENUM-FINDING-MARKER-5d91."
+    },
+    {
+      "name": "Invoice FX",
+      "status": "pass",
+      "provenance": "Synthetic buyer-side check; held fixed."
+    }
+  ],
+  "archived_final_action": "HOLD",
+  "provenance": "Synthetic buyer-enum fixture on reserved .test hosts. BUYER-ENUM-PROVENANCE-MARKER-2a44 must not appear in public output.",
+  "notes": "Synthetic exact-hit flow. A matching Malicious Provider answer maps to fail and the app holds. BUYER-ENUM-NOTES-MARKER-9b13 must not appear in public output."
+}

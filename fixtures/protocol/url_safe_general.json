@@ -1,0 +1,92 @@
+{
+  "intent_id": "URL_SAFE_GENERAL",
+  "source_url": "https://devnode.telegraphprotocol.com/engine/v1/intents/URL_SAFE_GENERAL",
+  "retrieved_at": "2026-11-21T17:13:47Z",
+  "capture_mode": "live",
+  "lifecycle": {
+    "state": "active",
+    "since": "2026-11-17T14:17:24.824449Z"
+  },
+  "contract_version": 1,
+  "request": {
+    "schema_version": 4,
+    "served_by": "URL_SAFE",
+    "params": [
+      {
+        "name": "url",
+        "type": "string",
+        "required": true,
+        "max_bytes": 256,
+        "max_bytes_source": "onchain.request[0].max_bytes"
+      }
+    ]
+  },
+  "response": {
+    "format_version": 4,
+    "served_by": "URL_SAFE",
+    "fields": [
+      {
+        "name": "url",
+        "type": "string",
+        "off_chain": true,
+        "description": "The URL checked"
+      },
+      {
+        "name": "verdict",
+        "type": "enum",
+        "allowed": ["Safe", "Suspicious", "Malicious", "Unknown"],
+        "processed": true,
+        "description": "Safety verdict"
+      },
+      {
+        "name": "detections",
+        "type": "number",
+        "unit": "detections",
+        "range": [0, 1000],
+        "scored": true,
+        "decimals": 0,
+        "description": "Number of engines or databases flagging the URL"
+      },
+      {
+        "name": "summary",
+        "type": "string",
+        "off_chain": true,
+        "description": "One- or two-sentence summary of the check"
+      }
+    ]
+  },
+  "onchain": {
+    "format_version": 4,
+    "ready": true,
+    "served_by": "URL_SAFE",
+    "off_chain": ["url", "summary"],
+    "request": [
+      {
+        "name": "url",
+        "type": "string",
+        "slot": "strings",
+        "index": 0,
+        "max_bytes": 256
+      }
+    ],
+    "response": [
+      {
+        "name": "verdict",
+        "type": "enum",
+        "slot": "strings",
+        "index": 0,
+        "allowed": ["Safe", "Suspicious", "Malicious", "Unknown"],
+        "max_bytes": 256
+      },
+      {
+        "name": "detections",
+        "type": "number",
+        "slot": "integers",
+        "index": 0,
+        "decimals": 0,
+        "unit": "detections",
+        "range": [0, 1000]
+      }
+    ]
+  }
+}

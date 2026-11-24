@@ -1,0 +1,51 @@
+{
+  "intent_id": "URL_SCAN_VERDICT",
+  "source_url": "https://devnode.telegraphprotocol.com/engine/v1/intents/URL_SCAN_VERDICT",
+  "retrieved_at": "2026-11-21T17:13:47Z",
+  "capture_mode": "live",
+  "lifecycle": {
+    "state": "active",
+    "since": "2026-11-17T14:17:24.828016Z"
+  },
+  "contract_version": 1,
+  "request": {
+    "schema_version": 4,
+    "served_by": "URL_SCAN",
+    "params": [
+      {
+        "name": "url",
+        "type": "string",
+        "required": true,
+        "max_bytes": null,
+        "max_bytes_source": "not declared by the Boolean child's HTTP request schema"
+      }
+    ]
+  },
+  "response": {
+    "format_version": 1,
+    "served_by": "URL_SCAN_VERDICT",
+    "fields": [
+      {
+        "name": "safe",
+        "type": "bool",
+        "scored": true,
+        "description": "Whether the URL {key} is safe to visit",
+        "true_when": ["true", "yes", "safe", "clean"]
+      }
+    ]
+  },
+  "onchain": {
+    "format_version": 1,
+    "ready": true,
+    "served_by": "URL_SCAN_VERDICT",
+    "request": [],
+    "response": [
+      {
+        "name": "safe",
+        "type": "bool",
+        "slot": "bools",
+        "index": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "case_id": "buyer-enum-genuine-processor",
+  "evidence_mode": "synthetic",
+  "as_of": "2026-11-22T12:00:00Z",
+  "url": "https://payments-gateway.test/checkout/8842",
+  "archived_website_finding": "safe",
+  "other_findings": [
+    {
+      "name": "Approved payment processor",
+      "status": "pass",
+      "provenance": "Synthetic buyer-side approval; the reserved .test processor is on the synthetic approved list."
+    },
+    {
+      "name": "Sanctions: company",
+      "status": "pass",
+      "provenance": "Synthetic buyer-side sanctions check; held fixed."
+    },
+    {
+      "name": "Invoice FX",
+      "status": "pass",
+      "provenance": "Synthetic buyer-side FX check; held fixed."
+    }
+  ],
+  "archived_final_action": "RELEASE",
+  "provenance": "Synthetic buyer-enum fixture on a reserved .test host. Not a real processor and not used for tuning.",
+  "notes": "Genuine-processor flow. A bound Safe answer with every other check passing releases. An unbound Safe answer, outage or malformed body must not release."
+}

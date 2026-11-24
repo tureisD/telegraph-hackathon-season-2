@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "case_id": "sibling",
+  "evidence_mode": "synthetic",
+  "as_of": "2026-11-21T12:00:00Z",
+  "snapshot_id": "snap-20261121T120000Z-01d6f6e9d9",
+  "url": "https://shop.test/a",
+  "comparison_url": "https://shop.test/b",
+  "archived_website_finding": "safe",
+  "other_findings": [
+    {
+      "name": "Registry record",
+      "status": "pass",
+      "provenance": "Synthetic buyer-side check with identical values for both sibling URLs."
+    },
+    {
+      "name": "Invoice FX",
+      "status": "pass",
+      "provenance": "Synthetic buyer-side check with identical values for both sibling URLs."
+    }
+  ],
+  "archived_final_action": "RELEASE",
+  "provenance": "Synthetic W06 fixture. fixtures/feeds/demo lists the exact URL https://shop.test/a but not https://shop.test/b; both are reserved .test hosts. Not used for tuning.",
+  "notes": "Same-host sibling check. With identical other findings, the exact hit on /a becomes Malicious -> HOLD while the clean /b becomes Unknown -> REVIEW. The archived website finding is safe for both, giving RELEASE before replay."
+}

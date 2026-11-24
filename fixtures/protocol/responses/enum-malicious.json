@@ -1,0 +1,19 @@
+{
+  "fixture_id": "enum-malicious",
+  "evidence_mode": "synthetic",
+  "manifest": "miners/url-reputation/miner.yaml",
+  "intent": "URL_SAFE_GENERAL",
+  "endpoint": "/v1/url-reputation",
+  "method": "POST",
+  "request": {
+    "url": "https://checkout.test/a"
+  },
+  "expected_http_status": 200,
+  "response": {
+    "url": "https://checkout.test/a",
+    "verdict": "Malicious",
+    "detections": 1,
+    "summary": "A fresh verified abuse entry matches this exact URL."
+  },
+  "note": "Synthetic enum response for offline mapping verification. The reserved .test URL is the exact URL of a synthetic entry in fixtures/feeds/demo, so the baseline demo generation reproduces this 200 response. Not a live capture and not a real phishing URL; the detection count is synthetic."
+}

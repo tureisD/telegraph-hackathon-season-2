@@ -1,0 +1,2 @@
+# Keep manifest, fixture and source digests reproducible across checkouts.
+* text=auto eol=lf

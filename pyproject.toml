@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "telegraph-threat-provider"
+version = "0.1.0"
+description = "Offline-reproducible URL reputation Provider for Telegraph invoice-review agents"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "ada-url==4.1.1",
+    "fastapi==0.165.0",
+    "pydantic==2.14.4",
+    "tldextract==5.4.0",
+    "uvicorn[standard]==0.54.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "httpx==0.28.1",
+    "pytest==9.2.0",
+    "pyyaml==6.0.4",
+]
+
+[tool.setuptools.packages.find]
+include = ["threat_provider*", "tools*", "evaluation*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,25 @@
+# Build-context exclusions for deploy/Dockerfile (BuildKit).
+# Build from the repository root:
+#   docker build -f deploy/Dockerfile -t telegraph-provider:local .
+# The image copies only the package, tools, evaluation, deploy and lock files.
+.git
+.idea
+.venv
+.local
+.pytest_cache
+.mypy_cache
+.ruff_cache
+**/__pycache__
+*.py[cod]
+*.egg-info
+tests
+fixtures
+miners
+restricted
+private
+secrets
+.env
+.env.*
+*.key
+*.pem
+*.seed

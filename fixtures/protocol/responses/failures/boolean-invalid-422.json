@@ -1,0 +1,20 @@
+{
+  "fixture_id": "boolean-invalid-422",
+  "evidence_mode": "synthetic",
+  "manifest": "miners/url-reputation/miner.boolean-candidate.yaml",
+  "intent": "URL_SCAN_VERDICT",
+  "endpoint": "/v1/url-verdict",
+  "method": "POST",
+  "request": {
+    "url": "merchant.test/no-scheme"
+  },
+  "expected_http_status": 422,
+  "expected_branch": "invalid_input",
+  "response": {
+    "error": {
+      "code": "invalid_url",
+      "message": "The url must be an absolute http or https URL."
+    }
+  },
+  "note": "Synthetic expected-failure branch for offline verification. Malformed input must return 422 with no fabricated Boolean. Reserved .test host; not a live capture."
+}

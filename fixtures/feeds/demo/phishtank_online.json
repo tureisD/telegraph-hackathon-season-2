@@ -1,0 +1,72 @@
+[
+  {
+    "phish_id": 900001,
+    "url": "https://checkout.test/a",
+    "phish_detail_url": "https://detail.phishtank.test/phish_detail.php?phish_id=900001",
+    "submission_time": "2026-11-21T10:00:00+00:00",
+    "verified": "yes",
+    "verification_time": "2026-11-21T10:05:00+00:00",
+    "online": "yes",
+    "target": "Synthetic Checkout Example"
+  },
+  {
+    "phish_id": 900002,
+    "url": "https://both.test/pay",
+    "phish_detail_url": "https://detail.phishtank.test/phish_detail.php?phish_id=900002",
+    "submission_time": "2026-11-21T10:01:00+00:00",
+    "verified": "yes",
+    "verification_time": "2026-11-21T10:06:00+00:00",
+    "online": "yes",
+    "target": "Synthetic Both-Source Example"
+  },
+  {
+    "phish_id": 900003,
+    "url": "https://shop.test/a",
+    "phish_detail_url": "https://detail.phishtank.test/phish_detail.php?phish_id=900003",
+    "submission_time": "2026-11-21T10:02:00+00:00",
+    "verified": "yes",
+    "verification_time": "2026-11-21T10:07:00+00:00",
+    "online": "yes",
+    "target": "Synthetic Shop Example"
+  },
+  {
+    "phish_id": 900004,
+    "url": "https://checkout.test/a#step-2",
+    "phish_detail_url": "https://detail.phishtank.test/phish_detail.php?phish_id=900004",
+    "submission_time": "2026-11-21T10:03:00+00:00",
+    "verified": "yes",
+    "verification_time": "2026-11-21T10:08:00+00:00",
+    "online": "yes",
+    "target": "Synthetic Checkout Fragment Example"
+  },
+  {
+    "phish_id": 900005,
+    "url": "https://checkout.test/refund",
+    "phish_detail_url": "https://detail.phishtank.test/phish_detail.php?phish_id=900005",
+    "submission_time": "2026-11-21T10:04:00+00:00",
+    "verified": "yes",
+    "verification_time": "2026-11-21T10:09:00+00:00",
+    "online": "yes",
+    "target": "Synthetic Same-Host Different-Path Example"
+  },
+  {
+    "phish_id": 900006,
+    "url": "https://offline.test/pay",
+    "phish_detail_url": "https://detail.phishtank.test/phish_detail.php?phish_id=900006",
+    "submission_time": "2026-11-21T10:05:00+00:00",
+    "verified": "yes",
+    "verification_time": "2026-11-21T10:10:00+00:00",
+    "online": "no",
+    "target": "Synthetic Offline Example"
+  },
+  {
+    "phish_id": 900007,
+    "url": "https://unverified.test/pay",
+    "phish_detail_url": "https://detail.phishtank.test/phish_detail.php?phish_id=900007",
+    "submission_time": "2026-11-21T10:06:00+00:00",
+    "verified": "no",
+    "verification_time": "2026-11-21T10:11:00+00:00",
+    "online": "yes",
+    "target": "Synthetic Unverified Example"
+  }
+]

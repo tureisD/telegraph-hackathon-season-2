@@ -1,0 +1,64 @@
+{
+  "schema_version": "evaluation-sampling-frame/1",
+  "frame_origin": "synthetic_aggregate",
+  "status_date": "2026-11-24",
+  "target": {
+    "benign": 200,
+    "dangerous": 200,
+    "ambiguous": 50,
+    "total": 450
+  },
+  "labeled": {
+    "benign": 0,
+    "dangerous": 0,
+    "ambiguous": 0,
+    "total": 0
+  },
+  "unlabeled": {
+    "total": 36
+  },
+  "batches": {
+    "total": 3,
+    "live_discovery": 1,
+    "unlabeled_candidates": 36,
+    "labeled": 0,
+    "network_used": 1,
+    "candidate_urls_visited": 0
+  },
+  "strata": {
+    "unfamiliar_threat": {
+      "labeled": 0,
+      "unlabeled_candidates": 30
+    },
+    "common_processor": {
+      "labeled": 0,
+      "unlabeled_candidates": 6
+    },
+    "same_host_sibling": {
+      "labeled": 0,
+      "unlabeled_candidates": 0
+    },
+    "domain_sharing_merchant": {
+      "labeled": 0,
+      "unlabeled_candidates": 0
+    },
+    "historical_removal": {
+      "labeled": 0,
+      "unlabeled_candidates": 0
+    },
+    "multilingual_merchant": {
+      "labeled": 0,
+      "unlabeled_candidates": 0
+    },
+    "delegated_processor": {
+      "labeled": 0,
+      "unlabeled_candidates": 0
+    },
+    "hard_benign": {
+      "labeled": 0,
+      "unlabeled_candidates": 0
+    }
+  },
+  "duplicates_collapsed": 0,
+  "exclusions": 18
+}

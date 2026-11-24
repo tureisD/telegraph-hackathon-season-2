@@ -1,0 +1,20 @@
+{
+  "fixture_id": "boolean-inconclusive-409",
+  "evidence_mode": "synthetic",
+  "manifest": "miners/url-reputation/miner.boolean-candidate.yaml",
+  "intent": "URL_SCAN_VERDICT",
+  "endpoint": "/v1/url-verdict",
+  "method": "POST",
+  "request": {
+    "url": "https://review.test/checkout"
+  },
+  "expected_http_status": 409,
+  "expected_branch": "inconclusive",
+  "response": {
+    "error": {
+      "code": "inconclusive",
+      "message": "Valid input but the assessment is inconclusive; no Boolean is emitted."
+    }
+  },
+  "note": "Synthetic expected-failure branch for offline verification. Valid but inconclusive input must return 409 with no fabricated Boolean. Reserved .test URL; not a live capture."
+}

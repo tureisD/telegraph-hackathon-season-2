@@ -1,0 +1,54 @@
+# Local synthetic-demo stack. Never use this for an operational deployment.
+#
+# This override is valid only together with the base file:
+#
+#   docker compose -f deploy/docker-compose.yml \
+#     -f deploy/docker-compose.demo.yml <command>
+#
+# It changes the Compose project name, selects explicit demo mode with the
+# documented fixture clock, and points both the reader and the updater at the
+# explicitly named `telegraph-provider-demo-state` volume. The production
+# stack keeps `telegraph-provider-state`. Compose project names do not isolate
+# explicitly named volumes, so the two names must differ on disk.
+#
+# Seed and serve with the same demo stack (seed first):
+#
+#   docker compose -f deploy/docker-compose.yml \
+#     -f deploy/docker-compose.demo.yml --profile updater run --rm \
+#     --volume "$PWD/fixtures/feeds/demo:/fixtures:ro" updater
+#   docker compose -f deploy/docker-compose.yml \
+#     -f deploy/docker-compose.demo.yml up -d provider
+#
+# The updater service below runs fixture mode against the demo volume. Do not
+# seed the demo by invoking the base operational updater.
+name: telegraph-provider-demo
+
+services:
+  provider:
+    environment:
+      THREAT_PROVIDER_MODE: demo
+      THREAT_PROVIDER_AS_OF: "2026-11-21T12:00:00Z"
+    volumes:
+      # Read-only demo snapshot; same demo volume the updater seeds.
+      - demo-provider-state:/var/lib/telegraph:ro
+
+  updater:
+    # Fixture mode publishes synthetic=true. The fixture directory is supplied
+    # as the /fixtures read-only mount in the documented `run` command; the
+    # demo volume is supplied here and must not be the production volume.
+    command:
+      - "--mode"
+      - "fixture"
+      - "--fixture-dir"
+      - "/fixtures"
+      - "--state-dir"
+      - "/var/lib/telegraph"
+    volumes:
+      # Read-write: the updater is the only writer, here for demo state only.
+      - demo-provider-state:/var/lib/telegraph
+
+volumes:
+  demo-provider-state:
+    # Explicit name. A project-name prefix or `-p` flag cannot separate two
+    # stacks that both declare `name: telegraph-provider-state`.
+    name: telegraph-provider-demo-state

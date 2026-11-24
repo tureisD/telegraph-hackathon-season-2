@@ -1,0 +1,19 @@
+{
+  "fixture_id": "enum-unknown",
+  "evidence_mode": "synthetic",
+  "manifest": "miners/url-reputation/miner.yaml",
+  "intent": "URL_SAFE_GENERAL",
+  "endpoint": "/v1/url-reputation",
+  "method": "POST",
+  "request": {
+    "url": "https://unknown-merchant.test/pay"
+  },
+  "expected_http_status": 200,
+  "response": {
+    "url": "https://unknown-merchant.test/pay",
+    "verdict": "Unknown",
+    "detections": 0,
+    "summary": "No fresh match and insufficient evidence for a conclusive verdict."
+  },
+  "note": "Synthetic enum response for offline mapping verification. Reserved .test URL; not a live capture and not a real phishing URL. Zero detections is a valid value."
+}

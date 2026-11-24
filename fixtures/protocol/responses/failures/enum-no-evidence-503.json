@@ -1,0 +1,20 @@
+{
+  "fixture_id": "enum-no-evidence-503",
+  "evidence_mode": "synthetic",
+  "manifest": "miners/url-reputation/miner.yaml",
+  "intent": "URL_SAFE_GENERAL",
+  "endpoint": "/v1/url-reputation",
+  "method": "POST",
+  "request": {
+    "url": "https://offline.test/pay"
+  },
+  "expected_http_status": 503,
+  "expected_branch": "no_evidence",
+  "response": {
+    "error": {
+      "code": "no_generation",
+      "message": "No readable evidence generation is available."
+    }
+  },
+  "note": "Synthetic expected-failure branch for offline verification. Missing evidence infrastructure must return 503 with no fabricated verdict fields. Reserved .test URL; not a live capture."
+}

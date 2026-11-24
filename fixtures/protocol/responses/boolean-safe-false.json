@@ -1,0 +1,16 @@
+{
+  "fixture_id": "boolean-safe-false",
+  "evidence_mode": "synthetic",
+  "manifest": "miners/url-reputation/miner.boolean-candidate.yaml",
+  "intent": "URL_SCAN_VERDICT",
+  "endpoint": "/v1/url-verdict",
+  "method": "POST",
+  "request": {
+    "url": "https://checkout.test/a"
+  },
+  "expected_http_status": 200,
+  "response": {
+    "safe": false
+  },
+  "note": "Synthetic Boolean response for offline mapping verification. Reserved .test URL; not a live capture and not a real phishing URL. A false Boolean is a legitimate conclusive value, not a missing field."
+}
