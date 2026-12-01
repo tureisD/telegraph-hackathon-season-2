@@ -1,0 +1,11 @@
+{
+  "case_id": "synthetic-example-only",
+  "url": "https://checkout.test/invoice/123",
+  "other_findings": {
+    "supplier_identity": "pass",
+    "processor_approval": "pass",
+    "sanctions": "pass",
+    "adverse_media": "pass"
+  }
+}
+
